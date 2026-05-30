@@ -1,0 +1,6 @@
+operation,operand_1,operand_2,correct_result
+SUM,232,212,444.0
+MUL,12,11,132.0
+SUB,50,20,30.0
+DIV,100,5,20.0
+POW,2,3,8.0
